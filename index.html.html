@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>aiwithcg Social Media Agency</title>
+<meta name="claude:search" content="Website for a social media agency offering Instagram and Facebook content services. Visitors see animated phone mockups and a process timeline, compare three monthly packages on a 30-day calendar and draft a WhatsApp enquiry. Bold violet and orange design in Hinglish.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f7f5ff;--card:#fff;--ink:#140f33;--mute:#5a5578;--line:#ded8f5;--v:#6a2cf0;--o:#ff6a2b;--p:#ec2a8b;--grad:linear-gradient(100deg,#6a2cf0,#ec2a8b 55%,#ff6a2b);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0c0822;--card:#17113a;--ink:#f4f1ff;--mute:#b5aed8;--line:#2e2562}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0c0822;--card:#17113a;--ink:#f4f1ff;--mute:#b5aed8;--line:#2e2562}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden}
+.w{max-width:1080px;margin:auto;padding:0 20px}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.2;margin:0 0 14px}
+h1{font-size:clamp(2rem,5.5vw,3.7rem);font-weight:800}h2{font-size:clamp(1.5rem,3.5vw,2.3rem)}h3{font-size:1.05rem}
+p{color:var(--mute);margin:0 0 16px;max-width:58ch}section{padding:64px 0}
+.btn{display:inline-block;border:0;border-radius:99px;padding:14px 28px;background:var(--grad);color:#fff;font:800 1rem Manrope,sans-serif;text-decoration:none;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 30px #ec2a8b55}
+nav{display:flex;justify-content:space-between;align-items:center;padding-top:18px;font:800 1.15rem Unbounded,sans-serif}nav .btn{font-size:.85rem;padding:10px 18px}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:30px;align-items:center}
+.stage{height:460px;position:relative;perspective:900px}
+.ph{position:absolute;left:calc(50% - 100px);top:20px;width:200px;height:410px;border-radius:32px;border:7px solid #140f33;box-shadow:0 30px 60px #0006;color:#fff;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;font:600 1.2rem/1.35 Unbounded,sans-serif;background:var(--grad);animation:float 6s ease-in-out infinite}
+.ph small{font:600 .85rem Manrope,sans-serif}
+.ph.a{transform:translateX(-105px) rotate(-11deg);background:linear-gradient(#ff9a3d,#e8480f);animation:none}
+.ph.b{transform:translateX(105px) rotate(11deg);background:linear-gradient(#2a6bff,#1b1470);animation:none}
+.band{background:var(--grad);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font:600 1.1rem Unbounded,sans-serif}
+.band div{display:inline-block;animation:run 22s linear infinite}.band span{margin-right:48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;transition:transform .3s,border-color .3s}
+.box:hover{transform:translateY(-8px);border-color:var(--p)}.box.big{grid-column:span 2}.box p{margin:0}
+.steps{list-style:none;padding:0;counter-reset:s;border-left:3px solid var(--v);margin-left:18px}
+.steps li{counter-increment:s;position:relative;padding:0 0 26px 38px}
+.steps li::before{content:counter(s);position:absolute;left:-19px;width:35px;height:35px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-weight:800}
+.plan{text-align:left;color:var(--ink);font:400 1rem Manrope,sans-serif;cursor:pointer;border:2px solid var(--line)}
+.plan b{display:block;font:800 2rem Unbounded,sans-serif;margin:8px 0}.plan span{display:block;color:var(--mute);margin-top:6px}
+.plan[aria-pressed=true]{border-color:var(--v);box-shadow:0 18px 44px #6a2cf055;transform:translateY(-8px)}
+.cal{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin:24px 0 12px}
+.cal i{aspect-ratio:1;border-radius:8px;border:1px dashed var(--line);color:var(--mute);display:grid;place-items:center;font:600 .8rem Manrope;font-style:normal;animation:pop .4s calc(var(--d)*25ms) both}
+.cal i.c{background:var(--o);color:#fff;border:0}.cal i.r{background:var(--v);color:#fff;border:0}
+details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:800}details p{margin:10px 0 0}
+input,select{width:100%;padding:13px;margin:4px 0 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit}
+.hide{opacity:0;transform:translateY(40px)}.rv{transition:opacity .7s,transform .7s}
+@keyframes float{50%{translate:0 -16px}}@keyframes run{to{transform:translateX(-50%)}}@keyframes pop{from{opacity:0;transform:scale(.3)}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.box.big{grid-column:auto}.cal{grid-template-columns:repeat(6,1fr)}.stage{zoom:.8}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.ph{overflow:hidden}.ph.a,.ph.b{font-size:.95rem;padding:20px 14px}.ph.b{text-align:right}
+.v{position:absolute;top:44px;font-style:normal}.v i{font-style:normal}
+.car{left:12px;width:78px;height:170px;overflow:hidden;border-radius:14px}.car div{display:flex;width:312px;animation:slide 6s ease-in-out infinite}
+.car i{width:78px;height:170px;display:grid;place-items:center;font-size:2.2rem;background:#fff;border:5px solid #ffd2ae;border-radius:14px}
+.ava{right:10px;width:80px}.head{width:80px;height:80px;border-radius:50%;background:#ffd2ae;position:relative;animation:float 3s ease-in-out infinite;box-shadow:0 0 0 7px #ffffff33}
+.head i{position:absolute;top:28px;left:22px;width:9px;height:11px;border-radius:50%;background:#140f33;animation:blink 3s infinite}.head i+i{left:49px}
+.head b{position:absolute;left:30px;top:52px;width:20px;height:6px;border-radius:0 0 20px 20px;background:#a32650;animation:talk .45s ease-in-out infinite alternate}
+.wave{display:flex;gap:5px;align-items:flex-end;justify-content:center;height:52px;margin-top:22px}.wave i{width:8px;height:100%;border-radius:8px;background:#fff;transform-origin:bottom;animation:eq .9s ease-in-out infinite alternate}
+.wave i:nth-child(2){animation-delay:-.6s}.wave i:nth-child(3){animation-delay:-.3s}.wave i:nth-child(4){animation-delay:-.8s}.wave i:nth-child(5){animation-delay:-.15s}
+.mo{left:0;right:0}.ring{width:100px;height:100px;margin:auto;border-radius:50%;display:grid;place-items:center;font-size:1.8rem;position:relative}
+.ring::before{content:"";position:absolute;inset:0;border-radius:50%;border:6px dashed #fff;animation:spin 8s linear infinite}
+.bars{height:90px;margin-top:30px}.bars i{width:16px}
+@keyframes slide{0%,25%{transform:none}33%,58%{transform:translateX(-78px)}66%,91%{transform:translateX(-156px)}100%{transform:translateX(-234px)}}
+@keyframes blink{45%,55%{scale:1}50%{scale:1 .1}}@keyframes talk{to{height:15px}}@keyframes eq{from{transform:scaleY(.2)}}@keyframes spin{to{rotate:360deg}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important}}
+</style>
+</head>
+<body>
+<nav class="w"><span>aiwithcg</span><a class="btn" href="#contact">Free baat karein</a></nav>
+<header class="w"><section class="hero">
+<div><h1>Scroll rukega. Brand yaad rahega.</h1>
+<p>Instagram aur Facebook ke liye carousel, avatar reels aur motion graphics. Content hum banate hain, business aap badhaiye.</p>
+<a class="btn" href="#packages">Packages dekhein</a></div>
+<div class="stage" aria-hidden="true">
+<div class="ph a"><div class="v car"><div><i>💡</i><i>📊</i><i>✅</i><i>💡</i></div></div>Carousel<small>Tips aur jaankari</small></div>
+<div class="ph b"><div class="v ava"><div class="head"><i></i><i></i><b></b></div><div class="wave"><i></i><i></i><i></i><i></i><i></i></div></div>Avatar reel<small>AI explainer</small></div>
+<div class="ph"><div class="v mo"><div class="ring">▶</div><div class="wave bars"><i></i><i></i><i></i><i></i><i></i></div></div>Motion graphics<small>Aapka offer, chalte visuals mein</small></div>
+</div></section></header>
+<div class="band" aria-hidden="true"><div></div></div>
+<main class="w">
+<section><h2>Jo hum banate hain</h2><div class="grid">
+<div class="box big"><h3>Avatar aur motion graphics reels</h3><p>AI avatar, explainer, animated text aur visuals jo aapki baat jaldi samjhayein.</p></div>
+<div class="box"><h3>Carousel posts</h3><p>Tips, guide aur problem-solution content.</p></div>
+<div class="box"><h3>Page setup</h3><p>Profile, bio, contact aur professional account.</p></div>
+<div class="box"><h3>Link promotion</h3><p>Website, WhatsApp, registration aur lead links.</p></div>
+<div class="box big"><h3>Brand aur product promotion</h3><p>Aapki services, USP, e-book, course aur offers ko saamne lana.</p></div>
+</div></section>
+<section><h2>Page se brand tak ka safar</h2><ol class="steps">
+<li><h3>Setup</h3>Page aur profile taiyaar.</li>
+<li><h3>Promote</h3>Zaroori links audience tak.</li>
+<li><h3>Educate</h3>Kaam ki jaankari wale carousel.</li>
+<li><h3>Explain</h3>Avatar reels se saaf samjhana.</li>
+<li><h3>Inspire</h3>Story reels, problem se solution.</li>
+<li><h3>Build</h3>Brand intro aur bharosa.</li>
+<li><h3>Convert</h3>Product offer aur saaf CTA.</li></ol></section>
+<section id="packages"><h2>Apna package chunein</h2>
+<div class="grid" id="plans"></div>
+<div class="cal" id="cal" aria-hidden="true"></div>
+<p id="sum" aria-live="polite"></p>
+<p>Orange = carousel, purple = reel. Ad budget aur paid tools ka kharch alag hai.</p></section>
+<section><h2>Sawal jo aksar aate hain</h2>
+<details><summary>Kya followers ya sales ki guarantee hai?</summary><p>Nahi. Hum regular aur achha content dete hain; result business, offer aur audience par bhi depend karta hai.</p></details>
+<details><summary>Ad chalane ka paisa package mein hai?</summary><p>Nahi, ad budget alag se lagta hai.</p></details>
+<details><summary>Shuru karne ke liye kya chahiye?</summary><p>Business ki jaankari, logo, photos aur aapke offers.</p></details></section>
+<section id="reviews" hidden><h2>Hamare clients kya kehte hain</h2><p>Asli customers ke reviews khud padhiye.</p><a class="btn" id="rev" target="_blank" rel="noopener">Customer reviews dekhein</a></section>
+<section id="contact"><div class="box"><h2>Apne brand ki shuruaat karein</h2>
+<label>Aapka naam<input id="n" autocomplete="name"></label>
+<label>Business ka naam<input id="bn"></label>
+<label>Package<select id="p"></select></label>
+<button class="btn" id="send">WhatsApp message taiyaar karein</button>
+<p id="msg" role="status"></p></div></section>
+</main>
+<script>
+// Aapka WhatsApp link
+const WHATSAPP="https://wa.me/message/GK3PTKZGW6SLP1";
+// Google review ya testimonials page ka link
+const REVIEW_LINK="https://drive.google.com/drive/folders/1VdIfxYkqqZkpW2RWjncz04HujTsZcKmK?usp=drive_link";
+if(REVIEW_LINK){document.getElementById("rev").href=REVIEW_LINK;document.getElementById("reviews").hidden=false}
+if(WHATSAPP){const f=document.createElement("a");f.className="btn";f.textContent="WhatsApp";f.href=WHATSAPP;f.target="_blank";f.rel="noopener";f.style.cssText="position:fixed;right:16px;bottom:16px;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px));background:#128c4a;z-index:20";document.body.append(f)}
+const PACKS=[
+ {n:"Starter",price:"₹2,999",c:6,r:3,s:"avatar + motion graphics reel",x:"Page setup, caption aur hashtags"},
+ {n:"Growth",price:"₹7,999",c:4,r:6,s:"avatar + advanced motion graphics reel",x:"Starter + daily story, monthly report"},
+ {n:"Pro",price:"₹14,999",c:4,r:15,s:"avatar + advanced motion graphics reel",x:"Growth + comments/DM reply, digital product ads"}];
+const $=id=>document.getElementById(id);
+const words="<span>Carousel</span><span>Avatar reels</span><span>Motion graphics</span><span>Instagram</span><span>Facebook</span>";
+document.querySelector(".band div").innerHTML=words.repeat(6);
+function pick(k){
+ const P=PACKS[k],t=P.c+P.r;let c=P.c,r=P.r,h="";
+ for(let d=1;d<=30;d++){
+  let y="";
+  if(Math.floor(d*t/30)>Math.floor((d-1)*t/30)){if(c&&(c>=r||!r)){y="c";c--}else{y="r";r--}}
+  h+=`<i class="${y}" style="--d:${d}">${d}</i>`;
+ }
+ $("cal").innerHTML=h;
+ $("sum").textContent=`${P.n}: ${P.c} carousel + ${P.r} ${P.s} har mahine.`;
+ [...$("plans").children].forEach((e,i)=>e.setAttribute("aria-pressed",i==k));
+ $("p").selectedIndex=k;
+}
+PACKS.forEach((P,i)=>{
+ const b=document.createElement("button");b.className="box plan";
+ b.innerHTML=`<h3>${P.n}</h3><b>${P.price}</b>per month<span>${P.c} carousel posts</span><span>${P.r} ${P.s}</span><span>${P.x}</span>`;
+ b.onclick=()=>pick(i);$("plans").append(b);
+ $("p").add(new Option(`${P.n} (${P.price})`,P.n));
+});
+$("p").onchange=e=>pick(e.target.selectedIndex);
+pick(2);
+if("IntersectionObserver" in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove("hide");io.unobserve(e.target)}}),{threshold:.05});
+ document.querySelectorAll("main>section").forEach(s=>{s.classList.add("rv","hide");io.observe(s)});
+}
+$("send").onclick=()=>{
+ const text=`Namaste, mera naam ${$("n").value} hai. Business: ${$("bn").value}. Mujhe ${$("p").value} package ke baare mein jaankari chahiye.`;
+ const a=document.createElement("a");a.href=WHATSAPP;a.target="_blank";a.rel="noopener";a.textContent="WhatsApp kholne ke liye yahan dabayein";
+ $("msg").replaceChildren("Ye message copy karke chat mein bhejein: "+text,document.createElement("br"),a);
+};
+</script>
+</body>
+</html>
